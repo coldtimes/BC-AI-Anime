@@ -1,5 +1,5 @@
 import OpenAI from 'openai';
-import { Message, Role, APIConfig } from './types';
+import { Message, Role, APIConfig } from './types.ts';
 
 // Create OpenAI client from API config
 function createClient(config: APIConfig): OpenAI {
