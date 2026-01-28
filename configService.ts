@@ -1,5 +1,5 @@
-import { APIConfig, APIProvider } from './types';
-import { DEFAULT_PROVIDERS } from './constants';
+import { APIConfig, APIProvider } from './types.ts';
+import { DEFAULT_PROVIDERS } from './constants.ts';
 
 export class ConfigService {
     private static instance: ConfigService;

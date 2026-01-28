@@ -1,4 +1,4 @@
-import { APIProvider } from './types';
+import { APIProvider } from './types.ts';
 
 export const VENICE_BASE_URL = "https://api.venice.ai/api/v1";
 export const MODEL_ID = "zai-org-glm-4.7";

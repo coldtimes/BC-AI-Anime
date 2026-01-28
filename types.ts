@@ -1,8 +1,10 @@
-export enum Role {
-    USER = 'user',
-    ASSISTANT = 'assistant',
-    SYSTEM = 'system'
-}
+export const Role = {
+    USER: 'user',
+    ASSISTANT: 'assistant',
+    SYSTEM: 'system'
+} as const;
+
+export type Role = typeof Role[keyof typeof Role];
 
 export interface Message {
     id: string;
